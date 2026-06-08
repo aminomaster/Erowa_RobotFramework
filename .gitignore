@@ -1,0 +1,12 @@
+# Virtuální prostředí Pythonu
+.venv/
+venv/
+__pycache__/
+
+# Výstupy z Robot Frameworku (logy a reporty)
+*.html
+*.xml
+*.png
+*.jpg
+
+/results
